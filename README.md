@@ -57,6 +57,4 @@ flowchart TD
 
 Python · FastMCP · Claude Desktop
 
-## 🌱 Next up
 
-- Spaced revision: remind me what to revise today
