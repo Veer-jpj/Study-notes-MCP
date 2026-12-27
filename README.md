@@ -12,13 +12,11 @@ An MCP server built with **FastMCP** that turns Claude Desktop into a personal s
 
 ## 🔁 How it works
 
-```mermaid
-flowchart LR
+flowchart TD
     A[Save notes] --> B[Take a quiz]
     B --> C[Record mistakes]
     C --> D[Revise weak topics]
     D --> B
-```
 
 ## 🚀 Setup
 
