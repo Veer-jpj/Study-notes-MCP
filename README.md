@@ -10,6 +10,17 @@ An MCP server built with **FastMCP** that turns Claude Desktop into a personal s
 - ❓ **Quizzes** you on them
 - 🎯 **Tracks** your weak topics, so you know what to revise
 
+## Demo
+
+**1. Saving my syllabus as a note**
+![Saving a note](image-1.png)
+
+**2. Getting quizzed and making a mistake**
+![Quiz and weak topic](image-2.png)
+
+**3. Next session, it asks my weak topic again**
+![Weak topic in next session](image-3.png)
+
 ## 🔁 How it works
 
 ```mermaid
